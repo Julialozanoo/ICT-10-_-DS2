@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+  <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: pink;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: lightcyan;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(10,0.5,10,10,0.90);
+      width: 320px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: lightcoral;
+    }
+    label {
+      font-weight: bold;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0 16px 0;
+      border: 1px solid lightcoral;
+      border-radius: 6px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      background: lightgreen;
+      color: lightslategray;
+      font-size: 20px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: lightpink;
+    }
+    #Connie {
+      margin-top: 25px;
+      white-space: pre-line;
+      font-family: monospace;
+      background: lightslategray;
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid lightsalmon;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Student Profile</h2>
+
+   <label>First and Last name:</label>
+<input type="text" id="name" placeholder="Enter"><br>
+
+<label>Age:</label>
+<input type="text" id="age" placeholder="Enter age"><br>
+
+<label>School:</label>
+<input type="text" id="school" placeholder="Enter your school"><br>
+
+<input type="button" value="Generate Message" py-click="collecting_data">
+
+<div id="Connie"></div>
+
+
+  <py-script src="main.py"></py-script>
+</body>
+</html>
